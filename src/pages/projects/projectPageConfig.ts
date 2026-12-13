@@ -4,7 +4,8 @@ import { gamePageSections as theGameOfLifeSections} from './theGameOfLifeNavigat
 import { gamePageSections as boidSimulationSections} from './BoidSimulationNavigation';
 import { gamePageSections as shallowWaterSimulationSections } from './ShallowWaterSimulationNavigation';
 import { gamePageSections as blindMansRequisiteSections } from './BlindMansRequisiteNavigation';
-import { gamePageSections as trashTalkSections, topbarTabs as trashTalkTopTabs } from './TrashTalkNavigation';
+import { gamePageSections as trashTalkSections } from './TrashTalkNavigation';
+import { gamePageSections as trashTalkPrivacySections } from './TrashTalkPrivacyPolicy';
 
 export const projectPageConfigs: Record<string, ProjectPageConfig> = {
   'the-pilgrims-journey': {
@@ -48,7 +49,9 @@ export const projectPageConfigs: Record<string, ProjectPageConfig> = {
     logo: "◆ Guqqy.dev      Trash  Talk",
     viewId: 'view-trash-talk',
     sections: trashTalkSections,
-    topTabs: trashTalkTopTabs,
+    subPages: [
+      { key: 'privacy-policy', label: 'Privacy Policy', sections: trashTalkPrivacySections },
+    ],
   },
 };
 

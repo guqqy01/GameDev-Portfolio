@@ -1,22 +1,5 @@
 import { ResponsiveItchEmbed } from '../../components/ItchEmbed';
-import type { GamePageSidebarSection, TopbarTabs } from '../../types';
-
-export const topbarTabs: TopbarTabs = 
-{
-    selectedTabKey: 'home',
-    tabs: 
-    [
-        {
-            key: 'home',
-            label: 'Home',
-        },
-        {
-            key: 'privacy_policy',
-            label: 'Privacy Policy',
-        },
-    ]
-};
-
+import type { GamePageSidebarSection } from '../../types';
 
 export const gamePageSections : GamePageSidebarSection ={
     label: 'Scene Explorer',

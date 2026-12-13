@@ -1,8 +1,8 @@
-import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
-import type { GamePageSection, GamePageSidebarSection, ProjectPageConfig, TopbarTab } from '../../types';
+import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
+import { useNavigate } from 'react-router-dom';
+import type { GamePageSection, GamePageSidebarSection, ProjectPageConfig, ProjectSubPage } from '../../types';
 import Header from '../../components/Header';
 import Sidebar from '../../components/Sidebar';
-import { topbarTabs } from './TrashTalkNavigation';
 
 const collectSectionTabs = (section: GamePageSidebarSection) => section.sections;
 
@@ -19,10 +19,15 @@ const SCROLL_LANDING_OFFSET = 80;
 
 type ProjectPageProps = {
   config: ProjectPageConfig;
+  subPage?: ProjectSubPage;
 };
 
-function ProjectPage({ config }: ProjectPageProps) {
-  const sectionTabs = useMemo(() => collectSectionTabs(config.sections), [config.sections]);
+function ProjectPage({ config, subPage }: ProjectPageProps) {
+  const navigate = useNavigate();
+  const sections = subPage?.sections ?? config.sections;
+  // Only projects with sub-pages get top tabs. The empty key is the main page.
+  const topTabs = config.subPages && [{ key: '', label: 'Home' }, ...config.subPages];
+  const sectionTabs = useMemo(() => collectSectionTabs(sections), [sections]);
   const initialSection = sectionTabs.find((tab) => tab.content)?.key ?? sectionTabs[0]?.key ?? '';
   const [currentTab, setCurrentTab] = useState<string>(initialSection);
 
@@ -115,6 +120,11 @@ function ProjectPage({ config }: ProjectPageProps) {
     onScroll(); // also start the timer immediately, in case the scroll is a no-op
   };
 
+  // Start each page at the top
+  useLayoutEffect(() => {
+    window.scrollTo(0, 0);
+  }, []);
+
   useEffect(() => {
     window.addEventListener('scroll', scheduleUpdate, { passive: true });
     updateActiveSection();
@@ -165,16 +175,16 @@ function ProjectPage({ config }: ProjectPageProps) {
   return (
     <div>
       <Header
-        returnTo={() => window.history.back()}
+        returnTo={() => navigate('/Home')}
         logo={config.logo}
-        tabs={config.topTabs}
+        tabs={topTabs}
         rightBar="OPEN TO WORK"
-        onSwitchTab={setCurrentTab}
-        currentTab={config.topTabs == null ? currentTab : config.topTabs.selectedTabKey}
+        onSwitchTab={(key) => navigate(key ? `/games/${config.id}/${key}` : `/games/${config.id}`)}
+        currentTab={subPage?.key ?? ''}
       />
 
       <div className="layout2">
-        <Sidebar onClick={handleSectionSelect} currentTab={currentTab} gamePageSections={config.sections} />
+        <Sidebar onClick={handleSectionSelect} currentTab={currentTab} gamePageSections={sections} />
         <div className="view" id={config.viewId}>
           <div className="page-sections" ref={sectionsContainerRef}>
             {renderSections(sectionTabs)}

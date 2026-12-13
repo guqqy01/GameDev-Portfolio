@@ -1,32 +1,32 @@
-﻿import { useState } from 'react';
+﻿import { Outlet, useLocation, useNavigate } from 'react-router-dom';
 import type { TopbarTab } from '../../types';
-import Topbar from '../../components/Header';
-import Portfolio from './portfolio';
-import About from './about';
-import Contact from './contact';
+import Header from '../../components/Header';
+
+// Each key is also the page's URL, so it must match a route path in App.tsx
+const tabs: TopbarTab[] = [
+  { key: 'Home', label: 'PORTFOLIO' },
+  { key: 'About', label: 'ABOUT' },
+  { key: 'Contact', label: 'CONTACT' },
+];
 
 function Home() {
-  const [currentTab, setCurrentTab] = useState<string>('portfolio');
-  const tabs: TopbarTab[] = [
-    { key: 'portfolio', label: 'PORTFOLIO' },
-    { key: 'about', label: 'ABOUT' },
-    { key: 'contact', label: 'CONTACT' },
-  ];
+  const navigate = useNavigate();
+  const { pathname } = useLocation();
+  const slug = pathname.split('/')[1].toLowerCase();
+  const currentTab = tabs.find((tab) => tab.key.toLowerCase() === slug)?.key ?? 'Home';
 
   return (
     <div>
-      <Topbar
+      <Header
         logo="◆ Guqqy.dev"
         tabs={tabs}
         rightBar="OPEN TO WORK"
-        onSwitchTab={(tab) => setCurrentTab(tab)}
+        onSwitchTab={(key) => navigate(`/${key}`)}
         currentTab={currentTab}
       />
 
       <div className="main">
-        {currentTab === 'portfolio' && <Portfolio />}
-        {currentTab === 'about' && <About />}
-        {currentTab === 'contact' && <Contact />}
+        <Outlet />
       </div>
     </div>
   );

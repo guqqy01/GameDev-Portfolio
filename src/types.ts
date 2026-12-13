@@ -5,12 +5,6 @@ export type TopbarTab = {
   label: string;
 };
 
-export type TopbarTabs = 
-{
-  tabs : TopbarTab[];
-  selectedTabKey: string;
-}
-
 export type GamePageSection = {
   key: string;
   label: string;
@@ -25,13 +19,18 @@ export type GamePageSidebarSection = {
   sections: GamePageSection[];
 };
 
+// An extra page under a project. `key` is its URL slug.
+export type ProjectSubPage = TopbarTab & {
+  sections: GamePageSidebarSection;
+};
+
 export type ProjectPageConfig = {
   id: string;
   title: string;
   logo: string;
   viewId: string;
   sections: GamePageSidebarSection;
-  topTabs?: TopbarTabs;
+  subPages?: ProjectSubPage[];
 };
 
 export type SidebarTab = {
