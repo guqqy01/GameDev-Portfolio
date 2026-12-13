@@ -46,18 +46,18 @@ export const gamePageSections : GamePageSidebarSection ={
           icon: '◉',
           content: (<>
               <p>
-                3.1 Information stored on your device<br/>
+                <h1>3.1 Information stored on your device</h1><br/>
                 The Game saves things like your settings, difficulty choice, progress and high scores on your device. This information is not sent to us. It is removed when you uninstall the Game or clear its data in your device settings.<br/><br/>
-                3.2 Information collected by Google AdMob<br/>
+                <h1>3.2 Information collected by Google AdMob</h1><br/>
                 The Game uses the Google Mobile Ads SDK to show rewarded ads. According to Google, this SDK automatically collects and shares the following types of information for advertising, analytics and fraud prevention:<br/>
                 • IP address. This may be used to estimate your general location.<br/>
                 • Device and account identifiers, such as your Android advertising ID and an app set ID, and where applicable identifiers related to Google accounts signed in on your device.<br/>
                 • Product interactions, such as app launches, taps and video views.<br/>
                 • Diagnostic information, such as app launch time, hang rate and energy usage.<br/>
                 This information is collected and handled by Google, not by us. We do not receive it in a form that identifies you. We only see summary reports from AdMob, such as the number of ads shown and the revenue they earned.<br/><br/>
-                3.3 Your consent choices<br/>
+                <h1>3.3 Your consent choices</h1><br/>
                 If you are in a region where the law requires your consent for advertising, the Game shows a consent message provided by Google (the User Messaging Platform) the first time you play. Your choices are stored on your device, and we do not receive them.<br/><br/>
-                3.4 What we do not collect<br/>
+                <h1>3.4 What we do not collect</h1><br/>
                 The Game does not collect your precise location, contacts, photos, files, camera or microphone data, and it does not include any social media login.
               </p>
             </>),
@@ -108,7 +108,7 @@ export const gamePageSections : GamePageSidebarSection ={
           icon: '◉',
           content: (<>
               <p>
-                The Game is not directed at children under [13 / 16 / the age you set in Play Console] and we do not knowingly collect personal information from children. If you are a parent or guardian and think a child has provided information through the Game, please contact us at guqqy.dev@gmail.com and we will help.
+                We do not knowingly collect personal information from children. If you are a parent or guardian and think a child has provided information through the Game, please contact us at guqqy.dev@gmail.com and we will help.
               </p>
             </>),
         },
