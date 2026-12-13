@@ -166,7 +166,7 @@ function ProjectPage({ config }: ProjectPageProps) {
       <Header
         returnTo={() => window.history.back()}
         logo={config.logo}
-        tabs={[] as TopbarTab[]}
+        tabs={config.topTabs == null ? [] : config.topTabs}
         rightBar="OPEN TO WORK"
         onSwitchTab={setCurrentTab}
         currentTab={currentTab}

@@ -25,6 +25,7 @@ export type ProjectPageConfig = {
   logo: string;
   viewId: string;
   sections: GamePageSidebarSection;
+  topTabs?: TopbarTab[];
 };
 
 export type SidebarTab = {
