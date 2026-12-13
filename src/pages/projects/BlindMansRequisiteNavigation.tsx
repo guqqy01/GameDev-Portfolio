@@ -1,7 +1,7 @@
 import ImageGrid from '../../components/ImageGrid';
 import type { GamePageSidebarSection } from '../../types';
 
-import BMRScreenshot from '../../assets/The Blind Mans Requisite/BMRScreenshot3.png'
+import BMRScreenshot from '../../assets/The Blind Mans Requisite/BMRScreenshot3.webp'
 export const gamePageSections : GamePageSidebarSection ={
     label: 'Scene Explorer',
     sections: [

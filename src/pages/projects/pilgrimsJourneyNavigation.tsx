@@ -1,22 +1,22 @@
 import type { GamePageSidebarSection, TopbarTab } from '../../types';
 import ImageGrid from '../../components/ImageGrid';
 
-import pjScreenshot from '../../assets/The Pilgrims Journey Images/The Pilgrims Journey (Gameplay) Screenshot.png';
-import pjScreenshot2 from '../../assets/The Pilgrims Journey Images/The Pilgrims Journey (Gameplay 2) Screenshot.png';
-import pjAttacksScreenshot1 from '../../assets/The Pilgrims Journey Images/The Pilgrims Journey (Weapon upgrade choice) Screenshot.png';
-import pjTilesScreenshot1 from '../../assets/The Pilgrims Journey Images/The Pilgrims Journey (Tiles) Screenshot.png';
-import pjMapGenerationScreenshot1 from '../../assets/The Pilgrims Journey Images/The Pilgrims Journey (Map Generation) Screenshot.png'
-import pjGlobalMapScreenshot1 from '../../assets/The Pilgrims Journey Images/The Pilgrims Journey (Global Map) Screenshot.png'
-import pjRandomEventBridge from '../../assets/The Pilgrims Journey Images/The Pilgrims Journey (Random Event Bridge) Screenshot.png'
-import pjShop from '../../assets/The Pilgrims Journey Images/The Pilgrims Journey (Shop) Screenshot.png'
-import pjLevelRelicReward from '../../assets/The Pilgrims Journey Images/The Pilgrims Journey (Level relic upgrade choice) Screenshot.png'
-import pjAudioDialogue from '../../assets/The Pilgrims Journey Images/The Pilgrims Journey (Audio Dialogue Custom Editor Window) Screenshot.png'
-import pjAbstractSelector1 from '../../assets/The Pilgrims Journey Images/The Pilgrims Journey (Spell Code, Showcasing AbstractSelector) Screenshot.png'
-import pjAbstractSelector2 from '../../assets/The Pilgrims Journey Images/The Pilgrims Journey (Spell Image, Showcasing AbstractSelector) Screenshot.png'
-import pjVector2IntListSelector from '../../assets/The Pilgrims Journey Images/The Pilgrims Journey (Tile Shape Selector, Showcasing visual Vector2Int array selection) Screenshot.png'
-import pjLocalMapCustomEditorWindow1 from '../../assets/The Pilgrims Journey Images/The Pilgrims Journey (Local Map Generator Custom Editor Window) Screenshot.png'
-import pjLocalMapCustomEditorWindow2 from '../../assets/The Pilgrims Journey Images/The Pilgrims Journey (Local Map Generator Custom Editor Window 2) Screenshot.png'
-import pjAutoTiler from '../../assets/The Pilgrims Journey Images/The Pilgrims Journey (Local Map Auto Tiler Custom Editor Window) Screenshot.png'
+import pjScreenshot from '../../assets/The Pilgrims Journey Images/The Pilgrims Journey (Gameplay) Screenshot.webp';
+import pjScreenshot2 from '../../assets/The Pilgrims Journey Images/The Pilgrims Journey (Gameplay 2) Screenshot.webp';
+import pjAttacksScreenshot1 from '../../assets/The Pilgrims Journey Images/The Pilgrims Journey (Weapon upgrade choice) Screenshot.webp';
+import pjTilesScreenshot1 from '../../assets/The Pilgrims Journey Images/The Pilgrims Journey (Tiles) Screenshot.webp';
+import pjMapGenerationScreenshot1 from '../../assets/The Pilgrims Journey Images/The Pilgrims Journey (Map Generation) Screenshot.webp'
+import pjGlobalMapScreenshot1 from '../../assets/The Pilgrims Journey Images/The Pilgrims Journey (Global Map) Screenshot.webp'
+import pjRandomEventBridge from '../../assets/The Pilgrims Journey Images/The Pilgrims Journey (Random Event Bridge) Screenshot.webp'
+import pjShop from '../../assets/The Pilgrims Journey Images/The Pilgrims Journey (Shop) Screenshot.webp'
+import pjLevelRelicReward from '../../assets/The Pilgrims Journey Images/The Pilgrims Journey (Level relic upgrade choice) Screenshot.webp'
+import pjAudioDialogue from '../../assets/The Pilgrims Journey Images/The Pilgrims Journey (Audio Dialogue Custom Editor Window) Screenshot.webp'
+import pjAbstractSelector1 from '../../assets/The Pilgrims Journey Images/The Pilgrims Journey (Spell Code, Showcasing AbstractSelector) Screenshot.webp'
+import pjAbstractSelector2 from '../../assets/The Pilgrims Journey Images/The Pilgrims Journey (Spell Image, Showcasing AbstractSelector) Screenshot.webp'
+import pjVector2IntListSelector from '../../assets/The Pilgrims Journey Images/The Pilgrims Journey (Tile Shape Selector, Showcasing visual Vector2Int array selection) Screenshot.webp'
+import pjLocalMapCustomEditorWindow1 from '../../assets/The Pilgrims Journey Images/The Pilgrims Journey (Local Map Generator Custom Editor Window) Screenshot.webp'
+import pjLocalMapCustomEditorWindow2 from '../../assets/The Pilgrims Journey Images/The Pilgrims Journey (Local Map Generator Custom Editor Window 2) Screenshot.webp'
+import pjAutoTiler from '../../assets/The Pilgrims Journey Images/The Pilgrims Journey (Local Map Auto Tiler Custom Editor Window) Screenshot.webp'
 
 
 export const gamePageSections: GamePageSidebarSection = 
