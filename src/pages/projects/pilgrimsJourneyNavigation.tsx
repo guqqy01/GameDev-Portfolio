@@ -18,12 +18,6 @@ import pjLocalMapCustomEditorWindow1 from '../../assets/The Pilgrims Journey Ima
 import pjLocalMapCustomEditorWindow2 from '../../assets/The Pilgrims Journey Images/The Pilgrims Journey (Local Map Generator Custom Editor Window 2) Screenshot.png'
 import pjAutoTiler from '../../assets/The Pilgrims Journey Images/The Pilgrims Journey (Local Map Auto Tiler Custom Editor Window) Screenshot.png'
 
-export const topbarTabs: TopbarTab[] = [
-  {
-    key: 'Test',
-    label: 'Test',
-  },
-];
 
 export const gamePageSections: GamePageSidebarSection = 
   {

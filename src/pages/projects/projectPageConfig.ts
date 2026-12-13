@@ -1,11 +1,10 @@
 import type { ProjectPageConfig } from '../../types';
 import { gamePageSections as pilgrimsJourneySections } from './pilgrimsJourneyNavigation';
-import { topbarTabs as pilgrimsJourneyTopTabs } from './pilgrimsJourneyNavigation';
 import { gamePageSections as theGameOfLifeSections} from './theGameOfLifeNavigation';
 import { gamePageSections as boidSimulationSections} from './BoidSimulationNavigation';
 import { gamePageSections as shallowWaterSimulationSections } from './ShallowWaterSimulationNavigation';
 import { gamePageSections as blindMansRequisiteSections } from './BlindMansRequisiteNavigation';
-import { gamePageSections as trashTalkSections } from './TrashTalkNavigation';
+import { gamePageSections as trashTalkSections, topbarTabs as trashTalkTopTabs } from './TrashTalkNavigation';
 
 export const projectPageConfigs: Record<string, ProjectPageConfig> = {
   'the-pilgrims-journey': {
@@ -14,7 +13,6 @@ export const projectPageConfigs: Record<string, ProjectPageConfig> = {
     logo: "◆ Guqqy.dev      The Pilgrim's Journey",
     viewId: 'view-pilgrims-journey',
     sections: pilgrimsJourneySections,
-    topTabs: pilgrimsJourneyTopTabs,
   },
   'the-blind-mans-requisite': {
     id: 'the-blind-mans-requisite',
@@ -50,6 +48,7 @@ export const projectPageConfigs: Record<string, ProjectPageConfig> = {
     logo: "◆ Guqqy.dev      Trash  Talk",
     viewId: 'view-trash-talk',
     sections: trashTalkSections,
+    topTabs: trashTalkTopTabs,
   },
 };
 

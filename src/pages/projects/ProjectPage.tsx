@@ -2,6 +2,7 @@ import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import type { GamePageSection, GamePageSidebarSection, ProjectPageConfig, TopbarTab } from '../../types';
 import Header from '../../components/Header';
 import Sidebar from '../../components/Sidebar';
+import { topbarTabs } from './TrashTalkNavigation';
 
 const collectSectionTabs = (section: GamePageSidebarSection) => section.sections;
 
@@ -166,10 +167,10 @@ function ProjectPage({ config }: ProjectPageProps) {
       <Header
         returnTo={() => window.history.back()}
         logo={config.logo}
-        tabs={config.topTabs == null ? [] : config.topTabs}
+        tabs={config.topTabs}
         rightBar="OPEN TO WORK"
         onSwitchTab={setCurrentTab}
-        currentTab={currentTab}
+        currentTab={config.topTabs == null ? currentTab : config.topTabs.selectedTabKey}
       />
 
       <div className="layout2">

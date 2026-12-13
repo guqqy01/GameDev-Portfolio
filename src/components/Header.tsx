@@ -1,4 +1,4 @@
-import type { TopbarTab as TopbarTabType } from '../types';
+import type { TopbarTabs as TopbarTabType } from '../types';
 
 type TopbarTabProps = {
   label: string;
@@ -9,7 +9,7 @@ type TopbarTabProps = {
 type TopbarProps = {
   returnTo?: () => void;
   logo?: string;
-  tabs: TopbarTabType[];
+  tabs?: TopbarTabType;
   rightBar?: string;
   onSwitchTab: (key: string) => void;
   currentTab: string;
@@ -39,7 +39,7 @@ function Header({ returnTo, logo = '◆ Guqqy.dev', tabs, rightBar = 'OPEN TO WO
         )}
         <span className="topbar-logo">{logo}</span>
         <nav className="topbar-tabs" aria-label="Section navigation">
-          {tabs.map((tab) => (
+          {tabs?.tabs.map((tab) => (
             <TopbarTabButton
               key={tab.key}
               label={tab.label}

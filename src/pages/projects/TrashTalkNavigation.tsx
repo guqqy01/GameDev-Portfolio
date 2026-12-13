@@ -1,5 +1,23 @@
-import type { GamePageSidebarSection } from '../../types';
-import { ItchEmbed, ResponsiveItchEmbed } from '../../components/ItchEmbed';
+import { ResponsiveItchEmbed } from '../../components/ItchEmbed';
+import type { GamePageSidebarSection, TopbarTabs } from '../../types';
+
+export const topbarTabs: TopbarTabs = 
+{
+    selectedTabKey: 'home',
+    tabs: 
+    [
+        {
+            key: 'home',
+            label: 'Home',
+        },
+        {
+            key: 'privacy_policy',
+            label: 'Privacy Policy',
+        },
+    ]
+};
+
+
 export const gamePageSections : GamePageSidebarSection ={
     label: 'Scene Explorer',
     sections: [

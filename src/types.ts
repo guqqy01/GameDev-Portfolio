@@ -5,6 +5,12 @@ export type TopbarTab = {
   label: string;
 };
 
+export type TopbarTabs = 
+{
+  tabs : TopbarTab[];
+  selectedTabKey: string;
+}
+
 export type GamePageSection = {
   key: string;
   label: string;
@@ -25,7 +31,7 @@ export type ProjectPageConfig = {
   logo: string;
   viewId: string;
   sections: GamePageSidebarSection;
-  topTabs?: TopbarTab[];
+  topTabs?: TopbarTabs;
 };
 
 export type SidebarTab = {

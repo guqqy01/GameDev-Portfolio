@@ -1,4 +1,6 @@
 import type { GamePageSidebarSection } from '../../types';
+
+
 export const gamePageSections : GamePageSidebarSection ={
     label: 'Scene Explorer',
     sections: [
